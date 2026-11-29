@@ -1,5 +1,5 @@
 #!/bin/bash
-# [AUTO-GENERATED] Built by vps_init/build.ps1 - edit source files under vps_init/lib/ or vps_init/modules/
+# [AUTO-GENERATED] 由 vps_init/build.sh 合并构建，请修改 vps_init/lib/ 或 vps_init/modules/ 下的源文件
 # =============================================================================
 # VPS 初始化配置脚本 (交互式)
 # 功能：Swap / BBR / 智能内核调优 / 时区 / Docker管理 / 服务清理 / 系统信息
